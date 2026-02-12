@@ -43,3 +43,8 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Folder SDK Flutter yang tidak sengaja masuk
+/flutter/
+/flutter_sdk.zip
+/my_bird_game/

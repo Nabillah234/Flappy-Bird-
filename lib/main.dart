@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:game_client/flappy_game.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 
+
 void main() => runApp(GameWidget(game: FlappyGame()));
 
 class MyApp extends StatelessWidget {
